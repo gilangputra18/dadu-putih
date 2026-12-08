@@ -1,8 +1,8 @@
 let firstRoll = true;
 let targetSumsFromFile = {
-    sum1: 26,
-    sum2: 29,
-    sum3: 30
+    sum1: 33,
+    sum2: 34,
+    sum3: 35
 };
 let rollCount = 0;
 
